@@ -1,0 +1,8 @@
+# Explicit allowlist. Backup payloads can be extensionless.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/stream.py
+!/export_group.py
+!/test_stream.py
